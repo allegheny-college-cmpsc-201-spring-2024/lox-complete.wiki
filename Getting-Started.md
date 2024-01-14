@@ -6,7 +6,7 @@ This wiki describes the toolchain necessary to run this implementation of the Lo
 
 ## Dependencies
 
-This repository contains the Java interpreter implementation, or `jlox`. To compile and run the code supplied, this repository uses:
+This repository contains the Java interpreter implementation of the Lox programming language, or `jlox`. To compile and run the code supplied, this repository uses:
 
 * [Java JDK/JRE](https://www.oracle.com/java/technologies/downloads/)
 * [Apache Maven](https://maven.apache.org/)

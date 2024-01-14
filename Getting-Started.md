@@ -23,8 +23,8 @@ Along with downloading and installing each component piecemeal, VSCode's Marketp
 
 Your lives are a bit easier. To download and install the necessary Java development kit and runtime, use the following commands (if using a Debian-derived distribution such as Ubuntu):
 
-* `apt-get install open-jdk`
-* `apt-get install open-jre`
+* `apt-get install default-jdk`
+* `apt-get install default-jre`
 
 ### Installing Apache Maven
 
@@ -40,3 +40,4 @@ Your lives are a bit easier. To download and install the necessary Java developm
 
 #### Debian-based Linux distributions
 
+* Use `apt-get` to install the latest version of Apache Maven: `apt-get install maven`

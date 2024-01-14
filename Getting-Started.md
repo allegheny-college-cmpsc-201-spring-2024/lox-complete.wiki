@@ -8,11 +8,35 @@ This wiki describes the toolchain necessary to run the implementation of the Lox
 
 This repository contains the Java interpreter implementation of the Lox programming language, or `jlox`. To compile and run the code supplied, this repository uses:
 
-* [Java JDK/JRE](https://www.oracle.com/java/technologies/downloads/)
-* [Apache Maven](https://maven.apache.org/)
-* [Microsoft VSCode](https://code.visualstudio.com/)
+* Java JDK/JRE
+* Apache Maven
+* Microsoft VSCode
 
-However, instead of downloading and installing each component piecemeal, VSCode's Marketplace features plugins that accommodate both the Java runtime and Maven integration. For those favoring individual installation, use the links above. For folks with VSCode installed:
+Along with downloading and installing each component piecemeal, VSCode's Marketplace features plugins that accommodate both the Java runtime and Maven integration. After installing VSCode, if not already installed:
 
-* Download the appropriate Java resources from the [VSCode "Java in Visual Studio Code" guide](https://code.visualstudio.com/docs/languages/java)
+* Download the appropriate Java resources from the [VSCode "Java in Visual Studio Code" guide](https://code.visualstudio.com/docs/languages/java), namely:
+  * The [Microsoft Build of OpenJDK](https://www.microsoft.com/openjdk)
 * The [VSCode Extension Pack for Java](https://code.visualstudio.com/docs/java/java-build) which features the Maven build platform
+* Install Apache Maven according to relevant OS instructions below
+
+#### Note for Linux distribution users
+
+Your lives are a bit easier. To download and install the necessary Java development kit and runtime, use the following commands (if using a Debian-derived distribution such as Ubuntu):
+
+* `apt-get install open-jdk`
+* `apt-get install open-jre`
+
+### Installing Apache Maven
+
+#### Windows
+
+* Download the [latest `zip` archive of Apache Maven](https://dlcdn.apache.org/maven/maven-3/3.9.6/binaries/apache-maven-3.9.6-bin.zip)
+* Create a folder in your `C:` drive partition at `C:\maven`
+* Extract the contents of the `zip` file to the `C:\maven` directory
+
+#### Mac OSX
+
+* Use `brew` to install the latest version of Apache Maven: `brew install maven`
+
+#### Debian-based Linux distributions
+

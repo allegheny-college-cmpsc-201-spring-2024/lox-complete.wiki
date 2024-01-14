@@ -2,7 +2,7 @@
 
 # `CMPSC 201`: Programming Languages 
 
-This wiki describes the toolchain necessary to run this implementation of the Lox programming language interpreter taken from Robert Nystrom's book [_Crafting Interpreters_](https://craftinginterpreters.com/contents.html).
+This wiki describes the toolchain necessary to run the implementation of the Lox programming language interpreter collected for use with the Spring 2024 iteration of Allegheny College's CMPSC 201: Programming languages. It is taken from Robert Nystrom's book [_Crafting Interpreters_](https://craftinginterpreters.com/contents.html).
 
 ## Dependencies
 

@@ -20,7 +20,7 @@ For our work, we're only concerned with `3` steps:
 
 ### Just Executing a Program
 
-The above steps are helpful in proving that the application does what the course _expects of it_. However, it's often helpful to run the application independent of the `test` lifecycle step to find out if it's doing what _you_ expect of it. To do this, we need to set a `Favorite`. To do so:
+The above steps provide proof that the application does what the course _expects of it_. However, it's often helpful to run the application independent of the `test` lifecycle step to find out if it's doing what _you_ expect of it. To do this, we need to set a `Favorite`. To do so:
 
 - Locate the `Favorites` section of the `Maven` extension window.
 - Click the `+` in the upper right corner of the `Maven` section title
